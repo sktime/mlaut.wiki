@@ -28,4 +28,5 @@ def list_datasets(hdf5_loc, hdf5_group)
    `hdf5_group` - path to group in HDF5
 
 **2. Returns**
+
   `dts_list` - list with full paths of elements in hdf5_group
