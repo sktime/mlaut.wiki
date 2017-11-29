@@ -4,4 +4,4 @@ This wiki will contain a basic documentation of the project.
 
 ### Main Classes
 
-[Data Class](class-mleap.Data)
+[Class Data](class-mleap.Data)
