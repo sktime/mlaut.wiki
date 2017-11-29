@@ -16,4 +16,5 @@ def check_file_exists(dataset_name, file_type):
 
 
 **2. Returns:** 
-unpickled file if exists, `False` otherwise 
+
+Unpickled file if exists, `False` otherwise 
