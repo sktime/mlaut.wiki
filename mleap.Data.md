@@ -4,14 +4,16 @@
 def pandas_to_db(save_loc_hdf5, datasets, dts_metadata, save_loc_hdd)
 ```
 
-<dl>
-  <dt>Parameters</dt>
-  <dd>datasets - array of pandas DataFrame objects <br> 
-   dts_metadata - JSON object</dd>
+**1. Parameters**
+
+  `datasets` - array of pandas DataFrame objects 
+
+   `dts_metadata` - JSON object</dd>
   
-  <dt>Returns</dt>
-  <dd>FilesIO object</dt>
-</dl>
+**2. Returns**
+
+  FilesIO object
+
 
 ---
 
@@ -19,11 +21,11 @@ def pandas_to_db(save_loc_hdf5, datasets, dts_metadata, save_loc_hdd)
 def list_datasets(hdf5_loc, hdf5_group)
 ```
 
-<dl>
-  <dt>Parameters</dt>
-  <dd> hdf5_loc - location of HDF5 on hard drive <br>
-       hdf5_group - path to group in HDF5</dd>
+**1. Parameters**
 
-  <dt>Returns </dt>
-  <dd>dts_list - list with full paths of elements in hdf5_group </dd>
-</dl>
+   hdf5_loc - location of HDF5 on hard drive
+
+   hdf5_group - path to group in HDF5
+
+**2. Returns**
+  dts_list - list with full paths of elements in hdf5_group
