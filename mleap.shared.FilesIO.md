@@ -9,8 +9,9 @@ Currently the functionality covers mainly interactions wiht HDF5 database
 def check_file_exists(dataset_name, file_type):
 ```
 1. Parameters
-⋅⋅⋅ `dataset_name`
-⋅⋅⋅ `file_type`
+
+   `dataset_name`
+   `file_type`
 
 Parameters | Type | Description
 :---| :--- | :---
