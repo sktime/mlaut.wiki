@@ -8,6 +8,7 @@ Currently the functionality covers mainly interactions wiht HDF5 database
 ```python
 def check_file_exists(dataset_name, file_type):
 ```
+
 | Parameters        | Values           | Description  |
 | :------------- |:-------------:| :-----|
 | dataset_name | String | Checks whether files exists on HDD|
