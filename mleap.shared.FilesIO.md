@@ -5,9 +5,9 @@ Currently the functionality covers mainly interactions wiht HDF5 database
 
 ## Methods
 
-'''python
+```python
 def check_file_exists(dataset_name, file_type):
-'''
+```
 ### Notes
 | Parameters        | Values           | Description  |
 | :------------- |:-------------:| :-----|
