@@ -8,12 +8,12 @@ Currently the functionality covers mainly interactions wiht HDF5 database
 ```python
 def check_file_exists(dataset_name, file_type):
 ```
-1. *Parameters*:
+1. **Parameters:**
 
    `dataset_name` (string) - Checks whether files exists on HDD
 
    `file_type` (string - flag) - Acceptable values are ML Model or Prediction. Depending on the input the path is appended to dataset_name
 
 
-2. *Returns*: 
+2. **Returns:** 
 unpickled file if exists, `False` otherwise 
