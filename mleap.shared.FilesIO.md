@@ -12,7 +12,7 @@ def check_file_exists(dataset_name, file_type):
 
    `dataset_name` (string) - Checks whether files exists on HDD
 
-   `file_type` (string - flag) - Acceptable values are ML Model or Prediction. Depending on the input the path is appended to dataset_name
+   `file_type` (string - flag) - Acceptable flags are ML Model or Prediction. Depending on the input the path is appended to dataset_name
 
 
 **2. Returns:** 
