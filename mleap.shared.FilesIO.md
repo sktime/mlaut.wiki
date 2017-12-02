@@ -81,6 +81,21 @@ Nothing
 ---
 
 ```python
+def save_array_hdf5(group, datasets, array_names, array_meta)
+```
+
+**1. Parameters**
+`group` *(String)* - location to save the data
+`datasets` *(Array)* - information to save
+`array_names` *(String)* - names of datasets
+
+**2. Return**
+
+*Nothing*
+
+---
+
+```python
 def save_prediction_accuracies_to_db(model_accuracies)
 ```
 
